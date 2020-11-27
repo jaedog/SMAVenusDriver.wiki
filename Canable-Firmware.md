@@ -5,3 +5,5 @@ To flash, either move the "boot" jumper into the boot position as labelled on th
 sudo dfu-util -d 0483:df11 -c 1 -i 0 -a 0 -s 0x08000000 -D canable-fw_d2cb159.bin
 
 After complete unplug and move jumper back to its original position and then plug into the computer.
+
+Note: A side-effect of the upstream fw is the TX/RX LEDs are swapped.
